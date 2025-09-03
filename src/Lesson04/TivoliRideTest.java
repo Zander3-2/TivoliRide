@@ -1,6 +1,6 @@
 package Lesson04;
 
-public class Scanner {
+public class TivoliRideTest {
     public static void main(String[] args) { test();}
     public static void test()
     {
@@ -8,6 +8,9 @@ public class Scanner {
 
         System.out.print("Enter your height");
         int height = input.nextInt();
+
+        System.out.print("Enter your weight");
+        int weight = input.nextInt();
 
     }
 }
